@@ -3,7 +3,7 @@ kotlin = "2.4.21"
 kotlinx = "1.11.0"
 logback = "1.6.8"
 kotest = "6.2.7"
-mockk = "1.14.12"
+mockk = "1.14.13"
 
 [libraries]
 # kotlin
